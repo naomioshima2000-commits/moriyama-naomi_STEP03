@@ -1,0 +1,67 @@
+header{
+    background-color:brown;
+    color: white;
+    text-align: center;
+    padding-top: 25px;
+}
+
+.container{
+    display: flex;
+}
+
+.sideber{
+    width: 300px;
+    
+}
+
+.content{
+    flex: 1;
+    padding: 20px;
+}
+
+nav{
+    padding-right: 30px;
+    background-color:aquamarine;
+}
+
+table{
+    width: 450px;
+    margin-right: 200px;
+}
+
+main{
+    background-color:bisque;
+
+}
+
+th{
+    text-align: center;
+    width: 120px;
+}
+
+td{
+    width: 40px;
+}
+
+
+
+button{
+    background-color: greenyellow;
+    color: white;
+    border-radius: 4px;
+    border-color: greenyellow;
+    margin-left: 400px;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color: green;
+    border-color: green;
+    color: white;
+}
+
+footer{
+    background-color:silver;
+}
+
+
